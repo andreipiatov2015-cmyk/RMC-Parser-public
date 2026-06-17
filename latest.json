@@ -1,0 +1,9 @@
+{
+  "application": "RMC Framework",
+  "version": "0.1.0",
+  "releaseDate": "2026-06-17",
+  "required": false,
+  "downloadZip": "",
+  "downloadMsi": "",
+  "changelog": "Первоначальный релиз фреймворка"
+}
