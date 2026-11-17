@@ -1,9 +1,10 @@
 {
   "application": "RMC Framework",
-  "version": "0.1.0",
-  "releaseDate": "2026-06-17",
+  "version": "0.1.30",
+  "releaseDate": "2026-10-29",
   "required": false,
   "downloadZip": "",
   "downloadMsi": "",
-  "changelog": "Первоначальный релиз фреймворка"
+  "downloadExe": "https://github.com/andreipiatov2015-cmyk/RMC-Parser-public/releases/download/v0.1.30/RMC.Framework-0.1.30.exe",
+  "changelog": ""
 }
